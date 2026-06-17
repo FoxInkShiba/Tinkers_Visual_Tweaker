@@ -1,0 +1,5 @@
+{
+  "ShibaCore": {
+    "corePlugin": "com.foxink.shiba.core.ShibaCorePlugin"
+  }
+}

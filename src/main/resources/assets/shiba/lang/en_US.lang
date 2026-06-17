@@ -1,0 +1,132 @@
+# en_US.lang
+
+# Editor Titles
+shiba.title.editor=Tinkers' Editor
+shiba.armor.title.editor=Armor Editor
+shiba.yoyo.editor_title=Yoyo Material Editor
+
+# Tabs
+shiba.tab.head=Head
+shiba.tab.handle=Handle
+shiba.tab.extra=Extra
+shiba.tab.bow=Bow
+shiba.tab.shaft=Shaft
+shiba.tab.bowstring=Bowstring
+shiba.tab.fletching=Fletching
+shiba.tab.admin=Admin
+shiba.tab.modifier_edit=Modifier Edit
+shiba.tab.trait_to_modifier=Trait→Modifier
+shiba.tab.modifier_to_trait=Modifier→Trait
+
+# Armor Tabs
+shiba.armor.tab.core=Core
+shiba.armor.tab.plates=Plates
+shiba.armor.tab.trim=Trim
+
+# Yoyo Tabs
+shiba.yoyo.tab.body=Body
+shiba.yoyo.tab.axle=Axle
+shiba.yoyo.tab.cord=Cord
+
+# Stats
+shiba.stat.durability=Durability
+shiba.stat.mining_speed=Mining Speed
+shiba.stat.attack=Attack
+shiba.stat.harvest_level=Harvest Level
+shiba.stat.modifier=Modifier
+shiba.stat.extra_durability=Extra Durability
+shiba.stat.draw_speed=Draw Speed (s)
+shiba.stat.range=Range
+shiba.stat.bonus_damage=Bonus Damage
+shiba.stat.bonus_ammo=Bonus Ammo
+shiba.stat.accuracy=Accuracy
+shiba.stat.level=Level
+shiba.stat.max_level=Max Level
+
+# Armor Stats
+shiba.armor.core.durability=Core Durability
+shiba.armor.core.defense=Defense
+shiba.armor.plates.modifier=Plates Modifier
+shiba.armor.plates.durability=Plates Durability
+shiba.armor.plates.toughness=Toughness
+shiba.armor.trim.extra_durability=Trim Extra Durability
+
+# Yoyo Stats
+shiba.yoyo.body.weight=Weight
+shiba.yoyo.body.attack=Attack
+shiba.yoyo.axle.friction=Friction
+shiba.yoyo.axle.modifier=Modifier
+shiba.yoyo.cord.friction=Friction
+shiba.yoyo.cord.length=Length
+
+# Buttons
+shiba.button.edit=Edit
+shiba.button.edit.armor=Edit Armor
+shiba.button.register=Register
+shiba.button.cancel=Cancel
+shiba.button.prev=Prev
+shiba.button.next=Next
+shiba.button.delete=Delete
+shiba.yoyo.editor_button=Open Editor
+
+# Selection Dialogs
+shiba.material.select=Select Material
+shiba.material.search=Search:
+shiba.material.count=%s materials
+shiba.material.page=Page %d / %d
+
+shiba.armor.material.select=Select Armor Material
+
+shiba.modifier.select=Select Modifier
+shiba.modifier.search=Search:
+shiba.modifier.count=%s modifiers
+shiba.modifier_edit.title=Modifier Editor
+shiba.modifier_edit.no_modifier_selected=No modifier selected
+shiba.modifier_edit.note=§oReload world or use /tinkersreload to apply changes
+
+shiba.trait.select=Select traits for %s (%s)
+shiba.trait.search=Search:
+shiba.trait.count=%s traits
+shiba.trait.page=Page %d / %d
+shiba.trait.empty=Empty
+shiba.trait.empty.desc=This part provides no traits
+
+# Conversion Editor
+shiba.trait_to_modifier.title=Trait → Modifier
+shiba.modifier_to_trait.title=Modifier → Trait
+shiba.select_trait=Select Trait
+shiba.select_modifier=Select Modifier
+shiba.modifier_id=Modifier ID
+shiba.trait_id=Trait ID
+shiba.display_name=Display Name
+shiba.description=Description
+shiba.max_level=Max Level
+shiba.req_modifiers=Required Modifiers
+shiba.level=Level
+shiba.color=Color (RGB)
+shiba.recipes=Recipes (; separated)
+shiba.existing_entries=Existing Entries
+
+# Conversion Editor — extra labels
+shiba.modifier_to_trait.color=Color (RGB)
+shiba.modifier_to_trait.trait_id=Trait ID
+
+# Admin Panel
+shiba.admin.add_part_to=Add part to: %s
+shiba.admin.remove_all_parts=Remove All Parts
+shiba.admin.all_parts_added=All parts added
+shiba.admin.new_material=New Material
+shiba.admin.new_armor_material=New Armor Material
+shiba.admin.register=Register
+
+# Errors & Messages
+shiba.error.no_parts=This material has no editable parts
+shiba.error.no_materials=No materials
+shiba.armor.error.not_loaded=§cConstruct's Armory not loaded
+shiba.yoyo.not_loaded=§cYoyos mod not loaded
+shiba.input.enter_value=Enter value (leave empty for default):
+
+# Misc
+shiba.section.stats=Stats
+shiba.section.traits=Traits
+shiba.traits.title=Traits

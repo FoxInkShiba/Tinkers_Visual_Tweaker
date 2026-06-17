@@ -1,0 +1,131 @@
+# zh_CN.lang
+
+# 编辑器标题
+shiba.title.editor=匠魂编辑器
+shiba.armor.title.editor=匠魂盔甲编辑器
+shiba.yoyo.editor_title=悠悠球材料编辑器
+
+# 标签页
+shiba.tab.head=头部
+shiba.tab.handle=手柄
+shiba.tab.extra=附件
+shiba.tab.bow=弓臂
+shiba.tab.shaft=箭杆
+shiba.tab.bowstring=弓弦
+shiba.tab.fletching=箭羽
+shiba.tab.admin=管理
+shiba.tab.modifier_edit=强化编辑
+shiba.tab.trait_to_modifier=词条转强化
+shiba.tab.modifier_to_trait=强化转词条
+
+# 盔甲标签页
+shiba.armor.tab.core=核心
+shiba.armor.tab.plates=板甲
+shiba.armor.tab.trim=镶边
+
+# 悠悠球标签页
+shiba.yoyo.tab.body=悠悠球体
+shiba.yoyo.tab.axle=悠悠球轴
+shiba.yoyo.tab.cord=悠悠球绳
+
+# 统计数值
+shiba.stat.durability=耐久度
+shiba.stat.mining_speed=挖掘速度
+shiba.stat.attack=攻击力
+shiba.stat.harvest_level=挖掘等级
+shiba.stat.modifier=系数
+shiba.stat.extra_durability=额外耐久
+shiba.stat.draw_speed=拉弓速度(秒)
+shiba.stat.range=射程
+shiba.stat.bonus_damage=额外伤害
+shiba.stat.bonus_ammo=额外弹药
+shiba.stat.accuracy=精准度
+
+# 盔甲数值
+shiba.armor.core.durability=核心耐久
+shiba.armor.core.defense=护甲值
+shiba.armor.plates.modifier=板甲系数
+shiba.armor.plates.durability=板甲耐久
+shiba.armor.plates.toughness=盔甲韧性
+shiba.armor.trim.extra_durability=镶边额外耐久
+
+# 悠悠球数值
+shiba.yoyo.body.weight=重量
+shiba.yoyo.body.attack=攻击
+shiba.yoyo.axle.friction=摩擦力
+shiba.yoyo.axle.modifier=修饰倍率
+shiba.yoyo.cord.friction=摩擦力
+shiba.yoyo.cord.length=长度
+
+# 按钮
+shiba.button.edit=编辑
+shiba.button.edit.armor=编辑盔甲
+shiba.button.register=注册
+shiba.button.cancel=取消
+shiba.button.prev=上一页
+shiba.button.next=下一页
+shiba.button.delete=删除
+shiba.yoyo.editor_button=打开编辑器
+
+# 选择对话框
+shiba.material.select=选择材料
+shiba.material.search=搜索:
+shiba.material.count=共 %s 个材料
+shiba.material.page=第 %d / %d 页
+
+shiba.armor.material.select=选择盔甲材料
+
+shiba.modifier.select=选择强化
+shiba.modifier.search=搜索:
+shiba.modifier.count=共 %s 个强化
+shiba.modifier_edit.title=强化编辑器
+shiba.modifier_edit.no_modifier_selected=未选择强化
+shiba.modifier_edit.note=§o修改后需要重进存档或/tinkersreload生效
+
+shiba.trait.select=为 %s 选择特质 (%s)
+shiba.trait.search=搜索:
+shiba.trait.count=共 %s 个特质
+shiba.trait.page=第 %d / %d 页
+shiba.trait.empty=无特质
+shiba.trait.empty.desc=这个部件没有提供任何特质
+
+# 转换编辑器
+shiba.trait_to_modifier.title=词条转强化
+shiba.modifier_to_trait.title=强化转词条
+shiba.select_trait=选择词条
+shiba.select_modifier=选择强化
+shiba.modifier_id=强化ID
+shiba.trait_id=词条ID
+shiba.display_name=显示名称
+shiba.description=描述
+shiba.max_level=最大等级
+shiba.req_modifiers=消耗修饰位
+shiba.level=等级
+shiba.color=颜色(RGB)
+shiba.recipes=配方(;分隔)
+shiba.existing_entries=已有条目
+
+# 管理面板
+shiba.admin.add_part_to=为 %s 添加部件
+shiba.admin.remove_all_parts=移除所有部件
+shiba.admin.all_parts_added=所有部件已添加
+shiba.admin.new_material=新建材料
+shiba.admin.new_armor_material=新建盔甲材料
+shiba.admin.register=注册
+
+# 错误和提示
+shiba.error.no_parts=这个材料没有任何可编辑的部件
+shiba.error.no_materials=没有材料
+shiba.armor.error.not_loaded=§cConstruct's Armory 未安装
+shiba.yoyo.not_loaded=§cYoyos 模组未安装
+shiba.input.enter_value=输入数值 (留空恢复默认):
+
+# 其他
+shiba.section.stats=属性设置
+shiba.section.traits=特质设置
+shiba.traits.title=特质
+# 转换编辑器-补充
+shiba.modifier_to_trait.color=颜色(RGB)
+shiba.modifier_to_trait.trait_id=词条ID
+shiba.stat.level=等级
+shiba.stat.max_level=最大等级
